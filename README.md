@@ -1,9 +1,9 @@
 # Dark-Thor-Coding-Guidelines
 
-Bộ hướng dẫn viết cho Claude (file `CLAUDE.md`) về cách viết và sửa code: suy nghĩ trước khi làm, giữ đơn giản, chỉ sửa những gì cần sửa, xác minh kiến thức bên ngoài và kết thúc bằng phần tóm tắt.
+A set of guidelines for Claude, written as a `CLAUDE.md` file, for writing and changing code: think before coding, keep solutions simple, touch only what is necessary, verify external knowledge, and end with a work recap.
 
-**Chỉ mang tính tham khảo.** Đây là một bộ quy tắc cá nhân, không phải tiêu chuẩn chính thức và chưa được kiểm chứng bằng đo lường. Hãy điều chỉnh cho phù hợp với dự án của bạn trước khi dùng.
+**Reference only.** This is a personal rule set. It is not an official standard and has not been measured or validated. Adapt it to your project before using it.
 
-## Cách dùng
+## Usage
 
-Sao chép `CLAUDE.md` vào thư mục gốc dự án, hoặc vào `~/.claude/CLAUDE.md` để áp dụng cho mọi dự án.
+Copy `CLAUDE.md` to the root of your project, or to `~/.claude/CLAUDE.md` to apply it to all projects.
