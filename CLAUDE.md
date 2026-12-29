@@ -91,7 +91,6 @@ Never leave intentional technical debt undocumented.
 
 Unless explicitly requested:
 
-- Don't change public APIs.
 - Don't change externally observable behavior.
 - Don't rename existing interfaces.
 - Don't introduce breaking changes.
